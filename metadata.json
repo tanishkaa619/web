@@ -1,0 +1,6 @@
+{
+  "name": "Our Digital Love Story",
+  "description": "A romantic, interactive digital love scrapbook and gift with customizable chapters, photos, and an admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

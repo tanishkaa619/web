@@ -1,0 +1,138 @@
+{
+  "users": [
+    {
+      "id": "usr-admin-1",
+      "email": "admin@love.story",
+      "role": "admin",
+      "passwordHash": "$2b$10$VNZYi.dmkL/G2/NErnwIxeEBnL85BmmcC/jmmdIiG06sRQQXpXqmu",
+      "createdAt": "2026-08-30T03:43:30.235Z"
+    }
+  ],
+  "siteContent": {
+    "id": "content-main",
+    "welcomeTitle": "HOWLA X DEVATHA ",
+    "welcomeMessage": " This is a tiny collection of memories, moments, and all the little things that make me love you. 💕",
+    "giftQuestionTitle": "PLS ACCEPT THE GIFT",
+    "giftQuestionSubtitle": "I made this website for my person 💌",
+    "giftPageImage": "",
+    "giftYesButtonText": "YES",
+    "ourStoryTitle": "OUR STORY",
+    "partnerNickname": "My Favorite Person",
+    "senderNickname": "With all my love",
+    "anniversaryDate": "",
+    "bgMusicEnabled": true
+  },
+  "chapters": [
+    {
+      "id": "chap-1",
+      "chapterNumber": "Chapter 01",
+      "title": "How It All Started 💗",
+      "description": "From that first nervous smile and endless conversations to the moment I realized you were becoming my entire world.",
+      "coverImage": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=1200&q=80",
+      "displayOrder": 1,
+      "createdAt": "2026-08-30T03:43:30.235Z"
+    },
+    {
+      "id": "chap-2",
+      "chapterNumber": "Chapter 02",
+      "title": "My Favorite Memories 🥺",
+      "description": "Sunset strolls, late-night car rides, laughing until our stomachs hurt, and the cozy silent moments where time stood still.",
+      "coverImage": "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=1200&q=80",
+      "displayOrder": 2,
+      "createdAt": "2026-08-30T03:43:30.235Z"
+    },
+    {
+      "id": "chap-3",
+      "chapterNumber": "Chapter 03",
+      "title": "COCA COLA DAY",
+      "description": "The goofy inside jokes, forehead kisses, quiet promises, and the endless reasons why my heart chooses you every single day, THANKS FOR THE GIANT DRINK tho lol",
+      "coverImage": "/uploads/love-1788064183441-215941023.mp4",
+      "displayOrder": 3,
+      "createdAt": "2026-08-30T03:43:30.235Z",
+      "updatedAt": "2026-08-30T04:30:47.512Z"
+    }
+  ],
+  "photos": [
+    {
+      "id": "photo-1-1",
+      "chapterId": "chap-1",
+      "imageUrl": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=1200&q=80",
+      "title": "The First Spark ✨",
+      "note": "I remember the very first day we talked. My heart wouldn't stop racing every time my phone lit up with your name.",
+      "date": "Our First Conversation",
+      "displayOrder": 1,
+      "likesCount": 12,
+      "createdAt": "2026-08-30T03:43:30.235Z"
+    },
+    {
+      "id": "photo-2-1",
+      "chapterId": "chap-2",
+      "imageUrl": "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=1200&q=80",
+      "title": "Sunset by the Ocean 🌅",
+      "note": "The sky was painted in pink and gold, but all I could look at was you holding my hand and making me feel safer than ever before.",
+      "date": "Summer Getaway",
+      "displayOrder": 1,
+      "likesCount": 19,
+      "createdAt": "2026-08-30T03:43:30.235Z"
+    },
+    {
+      "id": "photo-3-1",
+      "chapterId": "chap-3",
+      "imageUrl": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=1200&q=80",
+      "title": "My Safe Place 🏡❤️",
+      "note": "In a loud, busy world, being in your arms is the only place where everything feels quiet, warm, and wonderfully at peace.",
+      "date": "Every Single Day",
+      "displayOrder": 1,
+      "likesCount": 35,
+      "createdAt": "2026-08-30T03:43:30.235Z"
+    },
+    {
+      "id": "photo-1788065304690-xy8h",
+      "chapterId": "chap-3",
+      "imageUrl": "/uploads/love-1788065304550-228437430.jpg",
+      "mediaType": "image",
+      "title": "IMG 20260509 140624",
+      "note": "One of my favorite memories with you hehe",
+      "date": "",
+      "displayOrder": 2,
+      "likesCount": 1,
+      "createdAt": "2026-08-30T04:48:24.690Z"
+    },
+    {
+      "id": "photo-1788065304690-x4sq",
+      "chapterId": "chap-3",
+      "imageUrl": "/uploads/love-1788065304576-723448209.jpg",
+      "mediaType": "image",
+      "title": "IMG 20260509 140628",
+      "note": "I always have a smile on me when i am with youu",
+      "date": "",
+      "displayOrder": 3,
+      "likesCount": 1,
+      "createdAt": "2026-08-30T04:48:24.690Z"
+    },
+    {
+      "id": "photo-1788065894655-vne4",
+      "chapterId": "chap-3",
+      "imageUrl": "/uploads/love-1788065894423-198985595.mp4",
+      "mediaType": "video",
+      "title": "video 20260509 140543",
+      "note": "THANKS for tolerating my kothi gudha",
+      "date": "",
+      "displayOrder": 4,
+      "likesCount": 1,
+      "createdAt": "2026-08-30T04:58:14.655Z"
+    },
+    {
+      "id": "photo-1788065894655-z0qk",
+      "chapterId": "chap-3",
+      "imageUrl": "/uploads/love-1788065894440-858490826.mp4",
+      "mediaType": "video",
+      "title": "Snapchat 694078117",
+      "note": "bought the giant coke just for trying a kiss that we saw on a reel earlierr",
+      "date": "",
+      "displayOrder": 5,
+      "likesCount": 1,
+      "createdAt": "2026-08-30T04:58:14.655Z"
+    }
+  ]
+}

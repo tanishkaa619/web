@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, Cambria, serif;
+  --font-handwriting: "Caveat", "Sacramento", cursive;
+  --font-sans: "Outfit", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  
+  --color-romantic-50: #fff1f2;
+  --color-romantic-100: #ffe4e6;
+  --color-romantic-200: #fecdd3;
+  --color-romantic-300: #fda4af;
+  --color-romantic-400: #fb7185;
+  --color-romantic-500: #f43f5e;
+  --color-romantic-600: #e11d48;
+  --color-romantic-700: #be123c;
+  --color-romantic-800: #9f1239;
+  --color-romantic-900: #881337;
+  --color-romantic-950: #4c0519;
+}
+
+body {
+  background-color: #0d0711;
+  color: #ffe4e6;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+@keyframes float-up {
+  0% {
+    transform: translateY(100vh) rotate(0deg) scale(0.6);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.85;
+  }
+  85% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(-20vh) rotate(360deg) scale(1.15);
+    opacity: 0;
+  }
+}
+
+@keyframes pulse-gentle {
+  0%, 100% { transform: scale(1); opacity: 0.6; }
+  50% { transform: scale(1.08); opacity: 0.85; }
+}
+
+@keyframes glow-pulse {
+  0%, 100% {
+    box-shadow: 0 0 25px rgba(244, 63, 94, 0.35), 0 0 50px rgba(225, 29, 72, 0.15);
+  }
+  50% {
+    box-shadow: 0 0 35px rgba(244, 63, 94, 0.55), 0 0 70px rgba(236, 72, 153, 0.25);
+  }
+}
+
+.animate-float-up {
+  animation: float-up linear infinite;
+}
+
+.animate-pulse-gentle {
+  animation: pulse-gentle 4s ease-in-out infinite;
+}
+
+.animate-glow-pulse {
+  animation: glow-pulse 3s ease-in-out infinite;
+}
+
+/* Dark Lovey Glassmorphism cards */
+.glass-card {
+  background: rgba(22, 11, 26, 0.78);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(244, 63, 94, 0.22);
+}
+
+.glass-modal {
+  background: rgba(18, 9, 22, 0.94);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(251, 113, 133, 0.28);
+}
+
+/* Dark Romantic Custom scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #110815;
+}
+::-webkit-scrollbar-thumb {
+  background: #4c1126;
+  border-radius: 9999px;
+  border: 1px solid rgba(244, 63, 94, 0.2);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #e11d48;
+}
+
